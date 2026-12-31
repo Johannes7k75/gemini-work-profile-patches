@@ -29,6 +29,7 @@ object Constants {
         targets = listOf(
             // Patches locate code by stable strings and code shape, so new versions are expected to work.
             AppTarget(version = null, isExperimental = true),
+            AppTarget(version = "17.88.13.sa.arm64"),
             AppTarget(version = "17.72.17.ve.arm64"),
             AppTarget(version = "17.70.11.ve.arm64"),
         )
