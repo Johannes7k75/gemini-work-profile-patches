@@ -51,7 +51,7 @@ Manager → Settings → export keystore); with another key the clone has to be 
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.0.0](https://github.com/Johannes7k75/gemini-work-profile-patches/releases/tag/v1.0.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;7 patches total
+> **[v1.0.1](https://github.com/Johannes7k75/gemini-work-profile-patches/releases/tag/v1.0.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;7 patches total
 <details open>
 <summary>📦 Google&nbsp;&nbsp;•&nbsp;&nbsp;5 patches</summary>
 <br>

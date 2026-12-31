@@ -1,3 +1,9 @@
+## [1.0.1](https://github.com/Johannes7k75/gemini-work-profile-patches/compare/v1.0.0...v1.0.1) (2026-12-31)
+
+### 🐛 Bug Fixes
+
+* report conflicting clone package names ([e7afbbc](https://github.com/Johannes7k75/gemini-work-profile-patches/commit/e7afbbcf7e8791f9685ec8ed6db57f3bcacd29db))
+
 ## 1.0.0 (2026-11-10)
 
 ### ✨ New Features
