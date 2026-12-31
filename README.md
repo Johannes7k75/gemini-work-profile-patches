@@ -51,7 +51,7 @@ Manager → Settings → export keystore); with another key the clone has to be 
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.0.2](https://github.com/Johannes7k75/gemini-work-profile-patches/releases/tag/v1.0.2)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;7 patches total
+> **[v1.0.3](https://github.com/Johannes7k75/gemini-work-profile-patches/releases/tag/v1.0.3)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;7 patches total
 <details open>
 <summary>📦 Google&nbsp;&nbsp;•&nbsp;&nbsp;5 patches</summary>
 <br>
@@ -81,8 +81,8 @@ Manager → Settings → export keystore); with another key the clone has to be 
 
 **🎯 Supported versions:**
 
-| 1.0.995038376 |
-| :---: |
+| 1.0.411.1041356000.0-release | 1.0.995038376 |
+| :---: | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
