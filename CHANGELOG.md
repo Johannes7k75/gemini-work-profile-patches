@@ -1,3 +1,9 @@
+## [1.0.2](https://github.com/Johannes7k75/gemini-work-profile-patches/compare/v1.0.1...v1.0.2) (2026-12-31)
+
+### 🐛 Bug Fixes
+
+* support Google 17.88.13 device compliance check ([5dbde68](https://github.com/Johannes7k75/gemini-work-profile-patches/commit/5dbde685d105fe708d38e1bb1d0b18e57de5e644))
+
 ## [1.0.1](https://github.com/Johannes7k75/gemini-work-profile-patches/compare/v1.0.0...v1.0.1) (2026-12-31)
 
 ### 🐛 Bug Fixes
